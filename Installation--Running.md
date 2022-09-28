@@ -1,4 +1,4 @@
-# Basic Installation
+## Basic Installation
 
 1) Clone the tools repo: `git clone https://github.com/monolith-network/tools.git`
 2) Go into the `deploy` directory `cd tools/deploy`
